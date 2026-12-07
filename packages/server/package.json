@@ -1,0 +1,13 @@
+{
+  "name": "@lattice/server",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts",
+    "./peer": "./src/peer.ts",
+    "./protocol": "./src/protocol.ts"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
