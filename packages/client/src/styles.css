@@ -1,0 +1,122 @@
+:root {
+  --bg: #1e1e1e;
+  --panel: #252526;
+  --border: #333;
+  --text: #d4d4d4;
+  --muted: #8a8a8a;
+  --online: #4ec98b;
+  --connecting: #e2c08d;
+  --offline: #f14c4c;
+  color-scheme: dark;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+
+.room {
+  color: var(--muted);
+  font-family: ui-monospace, monospace;
+}
+
+.status::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status.online {
+  color: var(--online);
+}
+
+.status.connecting {
+  color: var(--connecting);
+}
+
+.status.offline {
+  color: var(--offline);
+}
+
+.peers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.peer {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--cursor, var(--border));
+  color: var(--cursor, var(--muted));
+}
+
+button {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #0e639c;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1177bb;
+}
+
+.editor {
+  flex: 1;
+  min-height: 0;
+}
+
+.remote-cursor {
+  position: relative;
+  border-left: 2px solid var(--cursor);
+  margin-left: -1px;
+}
+
+.color-0 { --cursor: #f28b82; }
+.color-1 { --cursor: #fbbc04; }
+.color-2 { --cursor: #81c995; }
+.color-3 { --cursor: #78d9ec; }
+.color-4 { --cursor: #8ab4f8; }
+.color-5 { --cursor: #c58af9; }
+.color-6 { --cursor: #ff8bcb; }
+.color-7 { --cursor: #fcad70; }
