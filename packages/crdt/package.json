@@ -1,0 +1,6 @@
+{
+  "name": "@lattice/crdt",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/rga.ts", "./fuzz": "./src/fuzz.ts" }
+}
