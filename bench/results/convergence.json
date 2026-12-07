@@ -1,0 +1,20 @@
+{
+  "benchmark": "convergence",
+  "model": "2-5 replicas, 1-4 rounds of 0-5 concurrent edits each, edit positions biased to start/end, partial shuffled delivery each round, 20% duplicated deliveries, full shuffled delivery at the end",
+  "scenarios": 100000,
+  "seeds": "1..100000",
+  "divergent": 0,
+  "divergentSeeds": [],
+  "replicas": 350100,
+  "ops": 3995077,
+  "deliveries": 13697278,
+  "elapsedMs": 13916,
+  "recordedAt": "2026-12-07T18:04:28.133Z",
+  "machine": {
+    "cpu": "Apple M1 Pro",
+    "cores": 8,
+    "memoryGb": 16,
+    "os": "Darwin 27.2.0 (arm64)",
+    "node": "v26.14.0"
+  }
+}

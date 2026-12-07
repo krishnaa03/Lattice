@@ -1,0 +1,41 @@
+{
+  "benchmark": "latency",
+  "setup": "8 WebSocket sessions in one Node process, server in a separate process, loopback, one edit per session every 50 ms at a random position (25% deletes) for 30 s",
+  "sessions": 8,
+  "durationMs": 30000,
+  "editsPerSecond": 160,
+  "opsSent": 4686,
+  "concurrentDuplicateDeletes": 2,
+  "missingDeliveries": 0,
+  "broadcastMs": {
+    "samples": 32788,
+    "mean": 1.221,
+    "p50": 0.88,
+    "p95": 3.074,
+    "p99": 5.659,
+    "max": 17.229
+  },
+  "syncMs": {
+    "samples": 4684,
+    "mean": 1.503,
+    "p50": 1.142,
+    "p95": 3.593,
+    "p99": 6.126,
+    "max": 17.229
+  },
+  "benchEventLoopLagMs": {
+    "p50": 1.043,
+    "p99": 7.138,
+    "max": 66.087
+  },
+  "converged": true,
+  "finalLength": 2404,
+  "recordedAt": "2026-12-07T18:04:58.700Z",
+  "machine": {
+    "cpu": "Apple M1 Pro",
+    "cores": 8,
+    "memoryGb": 16,
+    "os": "Darwin 27.2.0 (arm64)",
+    "node": "v26.14.0"
+  }
+}
